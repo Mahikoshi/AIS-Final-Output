@@ -1,0 +1,6 @@
+{
+  "name": "PlateWise: AI-Powered Budget Nutrition & Zero-Waste Meal Optimizer",
+  "description": "Multimodal UN SDG 2 meal optimizer for budget-conscious dorm students and solo residents in Cebu City.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
